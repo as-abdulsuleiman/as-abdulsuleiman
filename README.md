@@ -1,18 +1,17 @@
 <h1 align="center">Hi 👋, I'm Abdul Suleiman</h1>
 
 <h3 align="center">
-Full Stack Software Developer • SaaS Builder • Problem Solver
+Full Stack Software Developer • Problem Solver
 </h3>
 
 <p align="center">
-I design and build scalable web applications that solve real business problems using modern technologies.
-From architecting backend systems to crafting intuitive user experiences, I enjoy turning complex ideas into reliable, production-ready software.
+I design and build scalable web applications that solve real business problems using modern technologies. From architecting backend systems to crafting intuitive user experiences, I enjoy turning complex ideas into reliable, production-ready software.
 </p>
 
 <p align="center">
 
 <a href="mailto:a.s.abdulsuleiman@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/abdul-suleiman-9448021b7/">
@@ -29,73 +28,70 @@ From architecting backend systems to crafting intuitive user experiences, I enjo
 
 # 👨‍💻 About Me
 
-I'm a Full Stack Software Developer passionate about building software that is fast, scalable, and easy to use.
+I'm a Full Stack Software Developer passionate about building software that is fast, scalable, and user-focused.
 
-My work spans frontend development, backend architecture, database design, authentication, payment integrations, and cloud deployment. I enjoy taking products from idea to production and continuously improving them based on user needs.
+My experience spans frontend engineering, backend architecture, database design, authentication, payment integrations, and cloud deployment. I enjoy taking products from concept to production while writing clean, maintainable code.
 
-Recently, I've been building SaaS products, including **Provynx SMS**, while expanding my expertise in scalable system design and modern cloud infrastructure.
+I'm currently building SaaS products—including **Provynx SMS**—while expanding my expertise in distributed systems, cloud infrastructure, and software architecture.
 
-I believe great software is measured by the value it creates for users—not by the number of technologies used to build it.
+I believe the best software is measured by the value it creates for users and businesses.
 
 ---
 
 # 🚀 What I Do
 
-✅ Build production-ready SaaS applications
-
-✅ Design REST APIs and backend architectures
-
-✅ Develop responsive React & Next.js applications
-
-✅ Build secure authentication and payment systems
-
-✅ Optimize database performance with PostgreSQL & Prisma
-
-✅ Deploy scalable applications to modern cloud platforms
+- 🚀 Build production-ready SaaS applications
+- ⚛️ Develop high-performance React & Next.js applications
+- 🏗️ Design scalable backend architectures with NestJS & Node.js
+- 🔐 Build secure authentication & payment systems
+- 🗄️ Optimize PostgreSQL databases using Prisma ORM
+- ☁️ Deploy cloud-ready applications with modern DevOps practices
 
 ---
 
-# 🛠 Tech Stack
+# 🛠 Languages, Frameworks & Libraries
 
-### Frontend
+<p align="left">
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,html,css" />
-</p>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
 
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express" />
-</p>
-
-### Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma" />
-</p>
-
-### DevOps & Cloud
-
-<p>
-<img src="https://skillicons.dev/icons?i=docker,git,github,vercel,cloudflare,linux" />
 </p>
 
 ---
 
-# 🚀 Selected Projects
+# 🧰 Tools
 
-### 🔹 Provynx SMS
+<p align="left">
 
-A SaaS platform for virtual phone numbers, SMS verification and OTP services, built with a focus on scalability, reliability and user experience.
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
 
-### 🔹 AI Resume Builder
-
-An AI-powered resume platform that helps users create professional, ATS-friendly resumes with customizable templates and intelligent writing assistance.
+</p>
 
 ---
 
-# 📊 GitHub Stats
+# 📊 GitHub Statistics
 
 <p align="center">
 
@@ -123,7 +119,7 @@ An AI-powered resume platform that helps users create professional, ATS-friendly
 
 ---
 
-# 📈 Activity Graph
+# 📈 Contribution Graph
 
 <p align="center">
 
@@ -135,11 +131,11 @@ An AI-powered resume platform that helps users create professional, ATS-friendly
 
 # 🎯 Current Focus
 
-- Building scalable SaaS applications
-- AI-powered developer tools
-- System Design
-- Cloud Infrastructure
-- Performance Optimization
+- 🚀 Building scalable SaaS products
+- 🤖 AI-powered developer tools
+- ☁️ Cloud Infrastructure
+- 🏗️ System Design
+- 📱 Cross-platform application development
 
 ---
 
