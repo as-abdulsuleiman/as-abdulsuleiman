@@ -1,12 +1,12 @@
 # Hi, I'm Abdul Suleiman 👋
 
-### Frontend-focused Full Stack Developer | React, Next.js, TypeScript & Node.js
+### Full Stack Developer | React, Next.js, Node.js, NestJS & TypeScript
 
-I'm a Software Developer with 5+ years of frontend development experience and 2+ years of backend development experience.
+I'm a Full Stack Developer experienced in building scalable web applications, mobile products, and SaaS platforms.
 
-I specialize in building and maintaining web applications, admin dashboards, and mobile products. My experience covers frontend engineering, backend API integration, database-driven applications, authentication, and SaaS product development.
+My experience spans frontend and backend development, API design and integration, database architecture, authentication systems, and building end-to-end software solutions. I enjoy solving complex engineering problems, developing reliable applications, and turning ideas into production-ready products.
 
-I've worked on products across healthcare, sports, e-commerce, and messaging, contributing to applications used by real businesses and thousands of users.
+I've worked across healthcare, sports, e-commerce, and messaging, contributing to products used by real businesses and thousands of users.
 
 - 📍 Abuja, Nigeria
 - ⚛️ Frontend: React, Next.js, TypeScript, JavaScript
@@ -34,22 +34,24 @@ I've worked on products across healthcare, sports, e-commerce, and messaging, co
 ## Selected Projects & Professional Experience
 
 ### First Active 365
-Healthcare technology platform supporting healthcare staffing and operations.
+
+A healthcare technology platform supporting healthcare staffing and operations.
 
 - Developed and maintained the healthcare web application, including the main website and admin dashboard.
-- Managed ongoing application maintenance and frontend improvements for approximately three years after the initial development.
+- Managed ongoing application improvements and maintenance for approximately three years after the initial development.
 - Implemented new features, UI updates, bug fixes, and changes based on business requirements.
-- Created and maintained the platform's transactional email templates, which were integrated into the backend email system.
+- Created the platform's transactional email templates, which were integrated with the backend email system.
 - Took ongoing responsibility for keeping the website and admin application functional and up to date.
 
-**Focus:** Frontend Engineering, Admin Dashboards, Application Maintenance, Email Templates.
+**Focus:** Web Application Development, Admin Dashboards, Email Templates, Application Management.
 
 **Technologies:** React, JavaScript, Firebase.
 
 Website: https://firstactive365.com/
 
 ### DynastyU
-Sports recruiting platform connecting athletes, coaches, and fans, serving over 5,000 active users.
+
+A sports recruiting platform connecting athletes, coaches, and fans, serving over 5,000 active users.
 
 - Contributed to web and mobile application development.
 - Developed frontend features and integrated GraphQL APIs and backend services.
@@ -60,7 +62,8 @@ Sports recruiting platform connecting athletes, coaches, and fans, serving over 
 Website: https://dynastyu.com/
 
 ### Bloco
-E-commerce and event-ticketing platform that generated over £2M in gross merchandise value (GMV).
+
+An e-commerce and event-ticketing platform that generated over £2M in gross merchandise value (GMV).
 
 - Developed and maintained frontend application features.
 - Built reusable React components to improve consistency and development efficiency.
@@ -70,6 +73,7 @@ E-commerce and event-ticketing platform that generated over £2M in gross mercha
 **Technologies:** React, Next.js, TypeScript, MobX, Node.js, GraphQL.
 
 ### Provynx SMS
+
 Building a SaaS messaging platform focused on reliable OTP delivery and business messaging.
 
 - Developing frontend and backend application features.
@@ -81,6 +85,7 @@ Building a SaaS messaging platform focused on reliable OTP delivery and business
 Website: https://sms.provynx.com/
 
 ### IBBUL Hub
+
 A university-focused platform bringing campus services and student communities into one application.
 
 - Developing backend services and GraphQL APIs.
@@ -93,10 +98,11 @@ A university-focused platform bringing campus services and student communities i
 
 ## Areas of Interest
 
-- Scalable frontend architecture and application performance
+- Scalable application architecture
 - Backend development and API design
 - System design and database architecture
 - Cloud infrastructure and deployment
+- Application performance and optimization
 - AI-powered applications and automation
 
 ---
