@@ -2,18 +2,18 @@
 
 ### Full Stack Developer | React, Next.js, Node.js, NestJS & TypeScript
 
-I'm a Full Stack Developer who builds scalable web applications, mobile products, and SaaS platforms.
+I'm a Full Stack Developer experienced in building scalable web applications, mobile products, and SaaS platforms.
 
-I work across frontend and backend development, building user interfaces, APIs, database systems, authentication flows, and integrations. I enjoy solving engineering problems and turning ideas into reliable software that delivers real value.
+My experience spans frontend and backend development, API design and integration, database architecture, authentication systems, and building end-to-end software solutions. I enjoy solving complex engineering problems, developing reliable applications, and turning ideas into production-ready products.
 
-I've contributed to products across healthcare, sports, e-commerce, and messaging, including platforms used by thousands of users.
+I've worked across healthcare, sports, e-commerce, and messaging, contributing to products used by real businesses and thousands of users.
 
 - 📍 Abuja, Nigeria
-- **Frontend:** React, Next.js, TypeScript, JavaScript
-- **Backend:** Node.js, NestJS, Express.js
-- **Mobile:** React Native
-- **Databases:** PostgreSQL, MongoDB, Firebase Firestore
-- **APIs:** REST, GraphQL
+- ⚛️ **Frontend:** React, Next.js, TypeScript, JavaScript
+- ⚙️ **Backend:** Node.js, NestJS, Express.js
+- 📱 **Mobile:** React Native
+- 🗄️ **Databases:** PostgreSQL, MongoDB, Firebase Firestore
+- 🔌 **APIs:** REST, GraphQL
 
 ---
 
@@ -37,12 +37,13 @@ I've contributed to products across healthcare, sports, e-commerce, and messagin
 
 A healthcare technology platform supporting healthcare staffing and operations.
 
-- Developed the healthcare web application, including the main website and admin dashboard.
-- Continued managing and improving the frontend for approximately three years after the initial development.
-- Delivered new features, UI improvements, bug fixes, and updates based on business requirements.
-- Created transactional email templates integrated with the platform's backend email system.
+- Contributed to developing the platform from the initial stages through completion and production launch.
+- Worked on the healthcare web application, including the main website and admin dashboard.
+- Continued supporting the production platform for approximately three years after launch, handling bug fixes, resolving issues, implementing new changes, and delivering requested improvements.
+- Worked with the team to address client requests and keep the platform reliable and up to date.
+- Created transactional email templates integrated with the backend email system.
 
-**Focus:** Frontend Development, Healthcare Applications, Admin Dashboards, Email Templates.
+**Focus:** Full Project Development, Frontend Engineering, Admin Dashboards, Production Support, Email Templates.
 
 **Technologies:** React, JavaScript, Firebase.
 
@@ -53,8 +54,8 @@ Website: https://firstactive365.com/
 A sports recruiting platform connecting athletes, coaches, and fans, serving over 5,000 active users.
 
 - Contributed to web and mobile application development.
-- Built frontend features and integrated GraphQL APIs and backend services.
-- Worked across product features to deliver and improve the user experience.
+- Developed frontend features and integrated GraphQL APIs and backend services.
+- Worked across the application to deliver and improve production features.
 
 **Technologies:** React, Next.js, React Native, TypeScript, NestJS, GraphQL.
 
@@ -64,10 +65,10 @@ Website: https://dynastyu.com/
 
 An e-commerce and event-ticketing platform that generated over £2M in gross merchandise value (GMV).
 
-- Developed frontend features for the platform.
+- Developed and maintained frontend application features.
 - Built reusable React components to improve consistency and development efficiency.
-- Integrated user-facing features with backend APIs.
-- Worked on application state management and frontend performance.
+- Integrated frontend functionality with backend APIs.
+- Worked on application state management and user-facing features.
 
 **Technologies:** React, Next.js, TypeScript, MobX, Node.js, GraphQL.
 
@@ -75,8 +76,8 @@ An e-commerce and event-ticketing platform that generated over £2M in gross mer
 
 Building a SaaS messaging platform focused on reliable OTP delivery and business messaging.
 
-- Developing frontend and backend features.
-- Implementing authentication, payment, and messaging provider integrations.
+- Developing frontend and backend application features.
+- Working on authentication, payment integrations, and messaging provider integrations.
 - Designing database structures and API workflows.
 
 **Technologies:** Next.js, TypeScript, Node.js, PostgreSQL, Firebase.
