@@ -1,77 +1,99 @@
 # Hi, I'm Abdul Suleiman 👋
 
-### Full Stack Developer | React, Next.js, Node.js, NestJS & TypeScript
+### Frontend-focused Full Stack Developer | React, Next.js, Node.js, NestJS & TypeScript
 
-I build and maintain web applications, mobile products, and SaaS platforms, working across frontend, backend, databases, and API development.
+I build and maintain web applications, mobile applications, and SaaS products. My experience is primarily in frontend engineering, with hands-on backend development experience building APIs, authentication systems, database integrations, and business applications.
 
-I have experience delivering production software for products serving thousands of users and supporting significant business transactions. I enjoy solving complex engineering problems, building reliable systems, and taking features from idea to production.
+I enjoy working across the stack, solving engineering problems, and delivering software that supports real users and businesses.
 
-- 💻 5+ years of full-stack development experience
-- 🚀 Experience building and maintaining SaaS products
-- 🏗️ Backend development with Node.js and NestJS
-- ⚛️ Web and mobile development with React, Next.js and React Native
-- 🗄️ Database design and API development
-- 🌍 Based in Abuja, Nigeria
+- 📍 Abuja, Nigeria
+- 💻 Frontend engineering with React, Next.js and TypeScript
+- ⚙️ Backend development with Node.js and NestJS
+- 📱 Cross-platform mobile development with React Native
+- 🗄️ Database design, API development and integrations
+- 🚀 Experience building and maintaining production SaaS products
 
 ---
 
 ## Technical Skills
 
-**Languages**
+**Languages:** TypeScript, JavaScript, SQL
 
-TypeScript, JavaScript, SQL
+**Frontend:** React, Next.js, React Native, HTML5, CSS3, Tailwind CSS
 
-**Frontend**
+**Backend:** Node.js, NestJS, Express.js, REST APIs, GraphQL
 
-React, Next.js, React Native, HTML5, CSS3, Tailwind CSS
+**Databases & ORM:** PostgreSQL, MongoDB, Firebase Firestore, Prisma
 
-**Backend**
-
-Node.js, NestJS, Express.js, REST APIs, GraphQL
-
-**Databases & ORM**
-
-PostgreSQL, MongoDB, Firebase Firestore, Prisma
-
-**Tools & Infrastructure**
-
-Git, GitHub, Docker, Postman, Vercel, Railway, Cloudflare
+**Tools & Infrastructure:** Git, GitHub, Docker, Postman, Vercel, Railway, Cloudflare
 
 ---
 
-## Selected Experience
+## Selected Projects & Experience
 
-**DynastyU**
- 
-Contributed to a sports recruiting platform serving 5,000+ active users, working across web, mobile, backend services, and API integrations.
+### DynastyU
+A sports recruiting platform connecting athletes, coaches, and fans.
 
-**Bloco**
+- Contributed to web and mobile application development.
+- Worked across frontend features, backend services and GraphQL integrations.
+- Helped build and maintain a platform serving 5,000+ active users.
 
-Contributed to an e-commerce and ticketing platform that generated over £2M in gross merchandise value (GMV).
+**Technologies:** React, Next.js, React Native, TypeScript, NestJS, GraphQL.
 
-**Provynx SMS**
+### First Active 365
+A healthcare technology platform supporting healthcare staffing and operations.
 
-Building a SaaS messaging platform focused on reliable OTP delivery, messaging infrastructure, payment integrations, and backend services.
+- Worked on healthcare CRM functionality.
+- Implemented Firebase Authentication.
+- Contributed to software supporting healthcare professionals and operational workflows.
 
-**IBBUL Hub**
+**Technologies:** React, Firebase, JavaScript.
 
-Building a university-focused platform with NestJS, GraphQL, Prisma, and PostgreSQL.
+Website: [firstactive365.co.uk](https://firstactive365.co.uk/)
+
+### Bloco
+An e-commerce and event-ticketing platform that generated over £2M in gross merchandise value (GMV).
+
+- Contributed to frontend development and application features.
+- Worked with reusable components and state management.
+- Built and integrated frontend functionality with backend APIs.
+
+**Technologies:** React, Next.js, TypeScript, MobX, Node.js, GraphQL.
+
+### Provynx SMS
+Building a SaaS messaging platform focused on OTP delivery and business messaging.
+
+- Developing application features and backend services.
+- Working on authentication, payment integrations and messaging provider integrations.
+- Designing database structures and API workflows.
+
+**Technologies:** Next.js, TypeScript, Node.js, PostgreSQL, Firebase.
+
+Website: [provynx.com](https://provynx.com/)
+
+### IBBUL Hub
+A university-focused platform designed to bring campus services into one application.
+
+- Building backend services and GraphQL APIs.
+- Designing database models and application architecture.
+- Developing features for campus services and student communities.
+
+**Technologies:** NestJS, GraphQL, Prisma, PostgreSQL.
 
 ---
 
-## Currently Exploring
+## Areas of Interest
 
-- System design and scalable backend architecture
-- Cloud infrastructure and DevOps
+- Scalable frontend and backend architecture
+- System design and API development
+- Performance and application optimization
+- Cloud infrastructure and deployment
 - AI-powered applications and automation
-- Performance optimization
-- Distributed systems
 
 ---
 
-## Let's Connect
+## Connect With Me
 
-- LinkedIn: [linkedin.com/in/abdul-suleiman-9448021b7](https://www.linkedin.com/in/abdul-suleiman-9448021b7/)
-- Email: [a.s.abdulsuleiman@gmail.com](mailto:a.s.abdulsuleiman@gmail.com)
-- Portfolio: [View my portfolio](https://github.com/as-abdulsuleiman/abduls-portfolio)
-
+- **LinkedIn:** [Abdul Suleiman](https://www.linkedin.com/in/abdul-suleiman-9448021b7/)
+- **Email:** [a.s.abdulsuleiman@gmail.com](mailto:a.s.abdulsuleiman@gmail.com)
+- **GitHub:** [as-abdulsuleiman](https://github.com/as-abdulsuleiman)
