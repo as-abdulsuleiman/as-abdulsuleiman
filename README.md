@@ -6,7 +6,7 @@ I build and maintain web applications, mobile products, and SaaS platforms, work
 
 I have experience delivering production software for products serving thousands of users and supporting significant business transactions. I enjoy solving complex engineering problems, building reliable systems, and taking features from idea to production.
 
-- 💻 4+ years of full-stack development experience
+- 💻 5+ years of full-stack development experience
 - 🚀 Experience building and maintaining SaaS products
 - 🏗️ Backend development with Node.js and NestJS
 - ⚛️ Web and mobile development with React, Next.js and React Native
